@@ -1,0 +1,16 @@
+  443  git push -u origin main
+  444  git clone git@github.com:besnk/test1.git
+  445  git push -u origin main
+  446  git status
+  447  git push -u origin master
+  448  git push origin
+  449  git push origin master:main
+  450  git remote -v
+  451  ls
+  452  cd test1
+  453  mv file.txt test1
+  454  ls
+  455  echo "hello test1" > file1.txt
+  456  git add .
+  457  git commit -m "test"
+  458  git status
